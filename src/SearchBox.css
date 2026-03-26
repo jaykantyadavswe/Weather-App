@@ -1,3 +1,36 @@
+:root{
+    --Steel-blue: #2c5364;
+    --Deep-navy: #0f2027;
+    --Ocean-mid: #203a43;
+    --Glass-card: rgba(255,255,255,0.07);
+
+}
+
+.inp-form{
+    display: flex;
+}
+
 .SearchBox{
     text-align: center;
+    margin: 20px;
+    align-content: center;
+}
+
+.InputBox{
+    height: 30px;
+    width: 240px;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+
+
+
+.SearchBtn {
+    background-color: var(--Glass-card);
+    color: white;
+    border: 1px solid #ffffff;
+    border-radius: 8px;
+    padding: 2px;
+    width: 45px;
+    margin-left: 5px;
 }
